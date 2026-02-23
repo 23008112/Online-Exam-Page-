@@ -2,7 +2,7 @@ import React, { useState, useRef, useEffect } from "react";
 
 function ExamPage() {
 
-  const EXAM_DURATION = 60; 
+  const EXAM_DURATION = 120; 
 
 
   const [answer, setAnswer] = useState("");
